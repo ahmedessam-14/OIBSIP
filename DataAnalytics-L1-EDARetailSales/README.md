@@ -45,4 +45,4 @@ Python, pandas, NumPy, matplotlib, seaborn, Jupyter Notebook
 - `screenshots/`: key charts
 
 ## Demo Video
-LinkedIn post: _link will be added after posting_
+LinkedIn post: https://lnkd.in/p/epz8EGKB
