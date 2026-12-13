@@ -57,4 +57,4 @@ Python, pandas, numpy, Jupyter Notebook
 - `screenshots/`: key outputs
 
 ## Demo Video
-LinkedIn post: _link will be added after posting_
+[Watch the demo on LinkedIn](https://lnkd.in/p/eZ9_iSgq)
