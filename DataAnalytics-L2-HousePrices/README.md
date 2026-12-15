@@ -57,4 +57,4 @@ Single train/test split with fixed regularisation strengths, a small imputation 
 - `train.csv`: raw dataset (Kaggle)
 
 ## Demo Video
-LinkedIn post: _link will be added after posting_
+[Watch the demo on LinkedIn](https://lnkd.in/p/eVvPbA_R)
